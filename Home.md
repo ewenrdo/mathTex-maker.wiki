@@ -8,6 +8,7 @@
 * [[Éléments Visuels et Remarques]] : Les icônes de signalétique (remarques, exemples, attention...).
 * [[Exercices et Grilles]] : Les blocs d'exercices et les grilles à petits carreaux.
 * [[Exemple complet]] : Un modèle de document prêt à l'emploi.
+* [[Macros supplémentaires]] : D'autres macros utiles pour les cours.
 
 ---
-*Basé sur le fichier `mathtex.sty` (v1.2).*
+*Basé sur le fichier `mathtex.sty` (v1.1.3).*
